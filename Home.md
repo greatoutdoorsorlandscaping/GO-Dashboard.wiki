@@ -6,3 +6,4 @@ Auto numbering for estimate start at 10001 not 001
 create DNS for Brandon
 allow import backup
 auto export backup every 72 hours and email to our email 
+neon database and sql schema set up 
