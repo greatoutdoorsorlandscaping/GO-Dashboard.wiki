@@ -11,3 +11,6 @@ Welcome to the GO-Dashboard wiki!
 * link database to dashboard
 * auto export backup 
 * create database that can link to dashboard
+
+To Dos
+* blog post creation and schedule in dashboard https://docs.google.com/spreadsheets/d/1tOcH348SKxTezxlk9RPzR1EpHrHLwFN5/edit?gid=1205610647#gid=1205610647
